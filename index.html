@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body class="pagina-principal">
+    <nav class="nav-superior">
+        
+        <ul>
+            <div id="logo">
+            <img src="Img/Logo.png" alt="Logo del sitio">
+        </div>
+            <li><a href="index.html">Menu</a></li>
+            <li><a href="Anellament.html">Anellament</a></li>
+            <li><a href="Recull.html">Recull d'ocells</a></li>
+            <li><a href="Mapa.html">Mapa</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <div class="titulo-contenedor">
+            <h1>Observatori d'Aus</h1>
+        </div>
+         <div class="carrusel-container">
+            <div class="carrusel-slide fade">
+                <img src="Img/ànecs_vol.jpg" alt="Aves en su hábitat natural">
+            </div>
+            <div class="carrusel-slide fade">
+                <img src="Img/Gaig_blau.jpg" alt="Proceso de anillamiento">
+            </div>
+            
+            <div class="carrusel-slide fade">
+                <img src="Img/IMG_5241.JPG" alt="Observación de aves">
+            </div>
+            <div class="carrusel-slide fade">
+                <img src="Img/griset-1.jpg" alt="Especies de aves locales">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="contenedor-principal">
+            <section class="contenido">
+                <article>
+                    <h2>Benvinguts al Observatori</h2>
+                    <p>Aquest és el portal principal per el seguimient i estudi de les aus de la regió. Aquí trobareu informació sobre l'activitat d'anellament i espècies d'ocells.</p>
+                </article>
+                
+                <article>
+                    <h2>Els nostres objectius</h2>
+                    <p>Seguir amb els estudis duts a terme amb l'anellament podem entendre i fer un seguiment de les migracions dels ocells.</p>
+                    <p>Donar a coneixer a la gent sobre l'activitat i les espècies d'ocells que habiten a la nostre regió.</p>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <h3>Informació de Contacte</h3>
+        <address>
+            <p>Direcció: Carrer Principal 123, Ciutat, País</p>
+            <p>Teléfon: +1 234 567 890</p>
+            <p>Email: info@observatoriaus.com</p>
+        </address>
+        <p>&copy; 2023 Observatori d'Aus.</p>
+    </footer>
+   <script>
+// Carrusel automático simplificado
+let slideIndex = 0;
+
+function showSlides() {
+    // Obtener todos los carruseles en la página
+    const carruseles = document.getElementsByClassName("carrusel-container");
+    
+    // Para cada carrusel, mostrar la slide correspondiente
+    for (let i = 0; i < carruseles.length; i++) {
+        const slides = carruseles[i].getElementsByClassName("carrusel-slide");
+        
+        // Ocultar todas las slides de este carrusel
+        for (let j = 0; j < slides.length; j++) {
+            slides[j].style.display = "none";
+        }
+        
+        // Mostrar la slide actual de este carrusel
+        slides[slideIndex % slides.length].style.display = "block";
+    }
+    
+    // Incrementar índice para la siguiente imagen
+    slideIndex++;
+    
+    // Cambiar imagen cada 5 segundos
+    setTimeout(showSlides, 5000);
+}
+
+// Iniciar el carrusel cuando la página cargue
+document.addEventListener('DOMContentLoaded', showSlides);
+</script>
+</body>
+</html>
